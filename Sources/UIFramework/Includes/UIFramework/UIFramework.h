@@ -27,6 +27,7 @@
 #import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/Components/UICollectionLayoutGroup.h>
 #import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/Components/UICollectionLayoutItem.h>
 #import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/Components/UICollectionLayoutSection.h>
+#import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/Configuration/UICollectionLayoutEnvironment.h>
 #import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/SizeAndSpacing/UICollectionLayoutDimension.h>
 #import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/SizeAndSpacing/UICollectionLayoutSize.h>
 #import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/SizeAndSpacing/UICollectionLayoutSpacing.h>
