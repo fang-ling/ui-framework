@@ -24,6 +24,7 @@
 #import <UIFramework/Text/TextManagement/TextKitStringAttributes/GettingTextContentAttributes/TextKitStringAttributeKeys/GettingRenderingAttributeKeys/UIAttributedStringRenderingKeys.h>
 
 #import <UIFramework/UserInterface/ViewLayout/Constraints/UILayoutConstraint.h>
+#import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/SizeAndSpacing/UICollectionLayoutDimension.h>
 #import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/SizeAndSpacing/UICollectionLayoutSize.h>
 #import <UIFramework/UserInterface/ViewsAndControls/ContentViews/UIImageView+Addition.h>
 #import <UIFramework/UserInterface/ViewsAndControls/RelatedTypes/UIDirectionalRectangleEdge.h>
