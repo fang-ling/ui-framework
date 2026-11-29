@@ -22,21 +22,29 @@ import PackageDescription
 
 let package = Package(
   name: "ui-framework",
+  platforms: [.iOS(.v17)],
   products: [
     .library(name: "UIFramework", targets: ["UIFramework"])
   ],
   dependencies: [
-    .package(path: "../c-framework"),
-    .package(path: "../foundation-framework")
+    .package(url: "https://github.com/fang-ling/c-framework.git", from: "0.0.0-snapshot.0"),
+    .package(url: "https://github.com/fang-ling/core-graphics-framework.git", from: "0.0.0-snapshot.0"),
+    .package(url: "https://github.com/fang-ling/foundation-framework.git", from: "0.0.0-snapshot.0"),
+    .package(url: "https://git.fangling.dev/fangling/objective-c-framework.git", from: "0.0.0-snapshot.0")
   ],
   targets: [
     .target(
       name: "UIFramework",
       dependencies: [
         .product(name: "CFramework", package: "c-framework"),
-        .product(name: "FoundationFramework", package: "foundation-framework")
+        .product(name: "CoreGraphicsFramework", package: "core-graphics-framework"),
+        .product(name: "FoundationFramework", package: "foundation-framework"),
+        .product(name: "ObjectiveCFramework", package: "objective-c-framework")
       ],
-      publicHeadersPath: "Includes"
+      publicHeadersPath: "Includes",
+      cSettings: [
+        .headerSearchPath("InternalIncludes")
+      ]
     )
   ]
 )

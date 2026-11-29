@@ -19,6 +19,21 @@
 #ifndef UI_FRAMEWORK_H
 #define UI_FRAMEWORK_H
 
+#import <UIFramework/GraphicsDrawingAndPrinting/ImagesAndPDF/Representations/UIImage+Addition.h>
+
 #import <UIFramework/Text/TextManagement/TextKitStringAttributes/GettingTextContentAttributes/TextKitStringAttributeKeys/GettingRenderingAttributeKeys/UIAttributedStringRenderingKeys.h>
+
+#import <UIFramework/UserInterface/ViewLayout/Constraints/UILayoutConstraint.h>
+#import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Data/UIDiffableDataSourceSnapshot.h>
+#import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/Components/UICollectionLayoutGroup.h>
+#import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/Components/UICollectionLayoutItem.h>
+#import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/Components/UICollectionLayoutSection.h>
+#import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/Configuration/UICollectionLayoutEnvironment.h>
+#import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/SizeAndSpacing/UICollectionLayoutDimension.h>
+#import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/SizeAndSpacing/UICollectionLayoutSize.h>
+#import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/SizeAndSpacing/UICollectionLayoutSpacing.h>
+#import <UIFramework/UserInterface/ViewsAndControls/ContentViews/UIImageView+Addition.h>
+#import <UIFramework/UserInterface/ViewsAndControls/RelatedTypes/UIDirectionalEdgeInsets.h>
+#import <UIFramework/UserInterface/ViewsAndControls/RelatedTypes/UIDirectionalRectangleEdge.h>
 
 #endif
