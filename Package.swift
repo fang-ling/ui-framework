@@ -27,7 +27,7 @@ let package = Package(
     .library(name: "UIFramework", targets: ["UIFramework"])
   ],
   dependencies: [
-    .package(path: "../c-framework"),
+    .package(url: "https://github.com/fang-ling/c-framework.git", from: "0.0.0-snapshot.0"),
     .package(path: "../core-graphics-framework"),
     .package(path: "../foundation-framework"),
     .package(path: "../objective-c-framework")
