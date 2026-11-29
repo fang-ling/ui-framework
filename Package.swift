@@ -27,16 +27,23 @@ let package = Package(
   ],
   dependencies: [
     .package(path: "../c-framework"),
-    .package(path: "../foundation-framework")
+    .package(path: "../core-graphics-framework"),
+    .package(path: "../foundation-framework"),
+    .package(path: "../objective-c-framework")
   ],
   targets: [
     .target(
       name: "UIFramework",
       dependencies: [
         .product(name: "CFramework", package: "c-framework"),
-        .product(name: "FoundationFramework", package: "foundation-framework")
+        .product(name: "CoreGraphicsFramework", package: "core-graphics-framework"),
+        .product(name: "FoundationFramework", package: "foundation-framework"),
+        .product(name: "ObjectiveCFramework", package: "objective-c-framework")
       ],
-      publicHeadersPath: "Includes"
+      publicHeadersPath: "Includes",
+      cSettings: [
+        .headerSearchPath("InternalIncludes")
+      ]
     )
   ]
 )
