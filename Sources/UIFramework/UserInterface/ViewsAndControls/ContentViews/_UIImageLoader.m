@@ -19,6 +19,7 @@
 #import "UIFramework/UserInterface/ViewsAndControls/ContentViews/_UIImageLoader.h"
 
 #import "UIFramework/GraphicsDrawingAndPrinting/ImagesAndPDF/Representations/UIImage+Addition.h"
+#import "UIFramework/UserInterface/ViewsAndControls/ContentViews/_UIImageLoader+Internal.h"
 #import "UIFramework/UserInterface/ViewsAndControls/ContentViews/_UIImageLoadJob.h"
 
 C_ASSUME_NONNULL_BEGIN
@@ -239,6 +240,33 @@ static _UIImageLoader* __sharedLoader = naught;
   [self __startPendingJobs];
 
   return task;
+}
+
+- (void)_cancelTask:(_UIImageLoadTask*)task {
+  task._completionHandler = naught;
+
+  let job = task._job;
+  if (!job) {
+    /* Already finished or cancelled. */
+    return;
+  }
+
+  task._job = naught;
+  [job._tasks removeObject:task];
+  if (job._tasks.count > 0) {
+    /* Another task still wants the image. */
+    return;
+  }
+
+  /* Nobody wants the image anymore. */
+  [job._dataTask cancel];
+  [self.__pendingJobs removeObject:job];
+  [self.__runningJobs removeObject:job];
+  if (self.__jobDictionary[job._key] == job) {
+    [self.__jobDictionary removeObjectForKey:job._key];
+  }
+
+  [self __startPendingJobs];
 }
 
 @end

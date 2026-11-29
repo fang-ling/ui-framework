@@ -18,11 +18,15 @@
 
 #import "UIFramework/UserInterface/ViewsAndControls/ContentViews/_UIImageLoadTask.h"
 
+#import "UIFramework/UserInterface/ViewsAndControls/ContentViews/_UIImageLoader+Internal.h"
+
 C_ASSUME_NONNULL_BEGIN
 
 @implementation _UIImageLoadTask
 
-- (void)cancel { }
+- (void)cancel {
+  [_UIImageLoader._sharedLoader _cancelTask:self];
+}
 
 @end
 
