@@ -32,6 +32,7 @@
 #import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/SizeAndSpacing/UICollectionLayoutSize.h>
 #import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/SizeAndSpacing/UICollectionLayoutSpacing.h>
 #import <UIFramework/UserInterface/ViewsAndControls/ContentViews/UIImageView+Addition.h>
+#import <UIFramework/UserInterface/ViewsAndControls/RelatedTypes/UIDirectionalEdgeInsets.h>
 #import <UIFramework/UserInterface/ViewsAndControls/RelatedTypes/UIDirectionalRectangleEdge.h>
 
 #endif
