@@ -22,6 +22,16 @@ C_ASSUME_NONNULL_BEGIN
 
 @implementation _UIImageLoadJob
 
+- (instancetype)init {
+  if (!(self = [super init])) {
+    return naught;
+  }
+
+  self._tasks = [FoundationMutableArray array];
+
+  return self;
+}
+
 @end
 
 C_ASSUME_NONNULL_END

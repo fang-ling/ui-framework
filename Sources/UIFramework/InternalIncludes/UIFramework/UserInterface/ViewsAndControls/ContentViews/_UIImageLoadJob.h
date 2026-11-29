@@ -19,6 +19,8 @@
 #ifndef _UI_IMAGE_LOAD_JOB_H
 #define _UI_IMAGE_LOAD_JOB_H
 
+#import <UIFramework/UserInterface/ViewsAndControls/ContentViews/_UIImageLoadTask.h>
+
 #import <CFramework/CFramework.h>
 #import <CoreGraphicsFramework/CoreGraphicsFramework.h>
 #import <FoundationFramework/FoundationFramework.h>
@@ -33,6 +35,8 @@ C_ASSUME_NONNULL_BEGIN
 @property (nonatomic, copy, nonnull, readwrite) FoundationURL* _url;
 
 @property (nonatomic, assign, readwrite) CoreGraphicsSize _preferredThumbnailSize;
+
+@property (nonatomic, strong, nonnull, readwrite) FoundationMutableArray<_UIImageLoadTask*>* _tasks;
 
 @property (nonatomic, strong, nonnull, readwrite) FoundationURLSessionDataTask* _dataTask;
 
