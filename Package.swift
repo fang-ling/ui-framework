@@ -29,7 +29,7 @@ let package = Package(
   dependencies: [
     .package(url: "https://github.com/fang-ling/c-framework.git", from: "0.0.0-snapshot.0"),
     .package(url: "https://github.com/fang-ling/core-graphics-framework.git", from: "0.0.0-snapshot.0"),
-    .package(path: "../foundation-framework"),
+    .package(url: "https://github.com/fang-ling/foundation-framework.git", from: "0.0.0-snapshot.0"),
     .package(path: "../objective-c-framework")
   ],
   targets: [
