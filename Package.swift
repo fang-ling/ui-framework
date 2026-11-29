@@ -22,6 +22,7 @@ import PackageDescription
 
 let package = Package(
   name: "ui-framework",
+  platforms: [.iOS(.v17)],
   products: [
     .library(name: "UIFramework", targets: ["UIFramework"])
   ],
