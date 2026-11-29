@@ -19,6 +19,8 @@
 #ifndef UI_FRAMEWORK_H
 #define UI_FRAMEWORK_H
 
+#import <UIFramework/GraphicsDrawingAndPrinting/ImagesAndPDF/Representations/UIImage+Addition.h>
+
 #import <UIFramework/Text/TextManagement/TextKitStringAttributes/GettingTextContentAttributes/TextKitStringAttributeKeys/GettingRenderingAttributeKeys/UIAttributedStringRenderingKeys.h>
 
 #import <UIFramework/UserInterface/ViewLayout/Constraints/UILayoutConstraint.h>
