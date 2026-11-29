@@ -24,6 +24,7 @@
 #import <UIFramework/Text/TextManagement/TextKitStringAttributes/GettingTextContentAttributes/TextKitStringAttributeKeys/GettingRenderingAttributeKeys/UIAttributedStringRenderingKeys.h>
 
 #import <UIFramework/UserInterface/ViewLayout/Constraints/UILayoutConstraint.h>
+#import <UIFramework/UserInterface/ViewsAndControls/ContentViews/UIImageView+Addition.h>
 #import <UIFramework/UserInterface/ViewsAndControls/RelatedTypes/UIDirectionalRectangleEdge.h>
 
 #endif
