@@ -21,6 +21,7 @@
 
 #import <UIFramework/GraphicsDrawingAndPrinting/ImagesAndPDF/Representations/UIImage+Addition.h>
 
+#import <UIFramework/Text/FormattingAndAttributes/UILineBreakMode.h>
 #import <UIFramework/Text/TextManagement/TextKitStringAttributes/GettingTextContentAttributes/TextKitStringAttributeKeys/GettingRenderingAttributeKeys/UIAttributedStringRenderingKeys.h>
 
 #import <UIFramework/UserInterface/ViewLayout/Constraints/UILayoutConstraint.h>
