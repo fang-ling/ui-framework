@@ -26,6 +26,7 @@
 
 #import <UIFramework/UserInterface/ViewLayout/Constraints/UILayoutConstraint.h>
 #import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Data/UIDiffableDataSourceSnapshot.h>
+#import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/Appearance/UICollectionLayoutBoundarySupplementaryItem.h>
 #import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/Components/UICollectionLayoutGroup.h>
 #import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/Components/UICollectionLayoutItem.h>
 #import <UIFramework/UserInterface/ViewsAndControls/ContainerViews/CollectionViews/Layouts/Components/UICollectionLayoutSection.h>
@@ -36,5 +37,6 @@
 #import <UIFramework/UserInterface/ViewsAndControls/ContentViews/UIImageView+Addition.h>
 #import <UIFramework/UserInterface/ViewsAndControls/RelatedTypes/UIDirectionalEdgeInsets.h>
 #import <UIFramework/UserInterface/ViewsAndControls/RelatedTypes/UIDirectionalRectangleEdge.h>
+#import <UIFramework/UserInterface/ViewsAndControls/RelatedTypes/UIRectangleAlignment.h>
 
 #endif
