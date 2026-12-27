@@ -37,5 +37,6 @@
 #import <UIFramework/UserInterface/ViewsAndControls/ContentViews/UIImageView+Addition.h>
 #import <UIFramework/UserInterface/ViewsAndControls/RelatedTypes/UIDirectionalEdgeInsets.h>
 #import <UIFramework/UserInterface/ViewsAndControls/RelatedTypes/UIDirectionalRectangleEdge.h>
+#import <UIFramework/UserInterface/ViewsAndControls/RelatedTypes/UIRectangleAlignment.h>
 
 #endif
